@@ -23,9 +23,9 @@ jobs:
         run: npm ci
 
       - name: Install Linux audio dependency
-        run:
-          sudo apt-get update
-          sudo apt-get install -y libasound2t64
+        run: |
+            sudo apt-get update
+            sudo apt-get install -y libasound2t64
 
       -  name: Install Playwright Chromium
          run: npx playwright install chromium
