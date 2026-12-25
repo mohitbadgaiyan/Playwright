@@ -27,14 +27,12 @@ export default defineConfig({
     ['json', { outputFile: 'report.json' }]
   ],
   use: {
-    headless: true,
-    baseURL: 'http://eaapp.somee.com',
-    browserName: 'firefox',
-    actionTimeout: 0,
-    /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-    trace: 'on-first-retry',
-    testIdAttribute: 'data-test-id'
-  },
+  headless: true,
+  baseURL: 'http://eaapp.somee.com',
+  actionTimeout: 0,
+  trace: 'on-first-retry',
+  testIdAttribute: 'data-test-id'
+},
 
   /* Configure projects for major browsers */
   projects: [
